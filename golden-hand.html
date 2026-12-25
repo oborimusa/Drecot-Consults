@@ -1,1 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Hand Award | HTEA by Drecot Consults</title>
+<meta name="description" content="The Golden Hand Award honours excellent hotel and restaurant staff in Nigeria. An HTEA initiative by Drecot Consults.">
+<link rel="icon" href="drecot-favicon.png">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+  html{scroll-behavior:smooth}
+  body{background:#f7f7f7;color:#14213d}
 
+  /* HEADER */
+  header{background:#0b1f3a;padding:14px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;flex-wrap:wrap}
+  .logo img{height:55px;width:auto;display:block}
+  nav{display:flex;align-items:center;gap:20px}
+  nav a{color:#fff;text-decoration:none;font-size:15px;transition:color .2s}
+  nav a:hover{color:#f5b301}
+
+  /* MOBILE MENU */
+  #menu-toggle{display:none}
+  .menu-btn{display:none;font-size:26px;color:#f5b301;cursor:pointer;background:none;border:none;line-height:1}
+
+  /* HERO */
+  .hero{background:linear-gradient(rgba(11,31,58,.92),rgba(11,31,58,.92)),url('golden-hand.webp') center/cover no-repeat;color:#fff;text-align:center;padding:90px 6%}
+  .hero .tag{color:#f5b301;letter-spacing:3px;font-size:13px;font-weight:bold;margin-bottom:14px}
+  .hero h1{font-size:46px;margin-bottom:16px;line-height:1.2}
+  .hero h1 span{color:#f5b301}
+  .hero p{color:#dbe4f0;max-width:760px;margin:0 auto 30px;line-height:1.8;font-size:17px}
+  .btn{display:inline-block;background:#f5b301;color:#0b1f3a;padding:15px 32px;border-radius:30px;text-decoration:none;font-weight:bold;transition:transform .2s,background .2s}
+  .btn:hover{background:#ffc72c;transform:translateY(-2px)}
+  .btn.outline{background:transparent;color:#fff;border:2px solid #fff;margin-left:10px}
+  .btn.outline:hover{background:#fff;color:#0b1f3a}
+
+  section{padding:60px 6%}
+  h2{font-size:30px;margin-bottom:14px;text-align:center}
+  .sub{text-align:center;color:#555;max-width:780px;margin:0 auto 38px;line-height:1.75}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;max-width:1100px;margin:auto}
+  .card{background:#fff;padding:28px;border-radius:16px;box-shadow:0 4px 18px rgba(0,0,0,.07);border-top:5px solid #f5b301;transition:transform .2s,box-shadow .2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(0,0,0,.12)}
+  .card h3{margin-bottom:10px}
+  .card p{color:#555;line-height:1.65}
+
+  .steps{max-width:820px;margin:auto}
+  .step{background:#fff;padding:24px 28px;border-radius:14px;margin-bottom:16px;display:flex;gap:18px;box-shadow:0 4px 18px rgba(0,0,0,.06)}
+  .num{background:#f5b301;color:#0b1f3a;font-weight:bold;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .step h3{margin-bottom:4px}
+  .step p{color:#555;line-height:1.65;margin-top:4px}
+
+  .dark{background:#0b1f3a;color:#fff;text-align:center}
+  .dark h2{color:#f5b301}
+  .dark p{color:#dbe4f0;max-width:800px;margin:0 auto 28px;line-height:1.8}
+
+  footer{background:#071426;color:#fff;text-align:center;padding:34px 6%}
+  footer p{margin:6px 0;color:#dbe4f0}
+  footer a{color:#f5b301;text-decoration:none}
+
+  @media(max-width:700px){
+    .menu-btn{display:block}
+    .logo img{height:45px}
+    nav{display:none;flex-direction:column;align-items:flex-start;width:100%;margin-top:14px;gap:14px}
+    #menu-toggle:checked ~ nav{display:flex}
+    .hero h1{font-size:32px}
+    h2{font-size:24px}
+    .btn.outline{margin:12px 0 0}
+    .step{flex-direction:column;gap:10px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="logo" aria-label="Drecot Consults Home">
+    <img src="drecot-logo-dark-header.png" alt="Drecot Consults">
+  </a>
+  <input type="checkbox" id="menu-toggle" aria-hidden="true">
+  <label for="menu-toggle" class="menu-btn" aria-label="Toggle menu">☰</label>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="our-story.html">Our Story</a>
+    <a href="brand.html">Our Brands</a>
+    <a href="golden-hand.html">Golden Hand</a>
+    <a href="golden-hand-challenge.html">Challenge</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="tag">HTEA • HOSPITALITY AND TOURISM EXPO AWARDS</div>
+  <h1>The <span>Golden Hand</span> Award</h1>
+  <p>Behind every happy guest, there is a hand that served with excellence. The Golden Hand Award honours the receptionists, housekeepers, chefs, waiters and other hospitality workers who make Nigerian hotels great.</p>
+  <!-- Replace 234XXXXXXXXXX with your real WhatsApp number -->
+  <a class="btn" href="https://wa.me/234XXXXXXXXXX?text=I%20want%20to%20nominate%20someone%20for%20the%20Golden%20Hand%20Award" target="_blank" rel="noopener">Nominate a Worker</a>
+  <a class="btn outline" href="#categories">See Categories</a>
+</div>
+
+<section>
+  <h2>Why Golden Hand?</h2>
+  <p class="sub">Guests may forget your building, but they never forget how your people made them feel. When we honour good hands publicly, more hands will serve with excellence.</p>
+  <div class="grid">
+    <div class="card"><h3>Recognition</h3><p>Hardworking staff are seen, celebrated and honoured before the whole industry.</p></div>
+    <div class="card"><h3>Motivation</h3><p>Other workers are inspired to raise their standard of service.</p></div>
+    <div class="card"><h3>Hotel Reputation</h3><p>Hotels with Golden Hand winners earn guest trust and repeat bookings.</p></div>
+    <div class="card"><h3>Career Growth</h3><p>Winners build a name that opens doors through HospitalityRecruit.</p></div>
+  </div>
+</section>
+
+<section id="categories" style="background:#fff">
+  <h2>Award Categories</h2>
+  <p class="sub">One golden hand in every department of the hotel.</p>
+  <div class="grid">
+    <div class="card"><h3>Golden Receptionist</h3><p>The first smile and the warmest welcome.</p></div>
+    <div class="card"><h3>Golden Housekeeper</h3><p>The hand behind every clean, fresh room.</p></div>
+    <div class="card"><h3>Golden Chef</h3><p>The hand behind every memorable meal.</p></div>
+    <div class="card"><h3>Golden Waiter / Waitress</h3><p>The hand that serves with grace and speed.</p></div>
+    <div class="card"><h3>Golden Bartender</h3><p>The hand behind every perfect drink.</p></div>
+    <div class="card"><h3>Golden Security / Porter</h3><p>The hand that keeps guests safe and settled.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>How Nomination Works</h2>
+  <p class="sub">Simple, open, and based on real service.</p>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><div><h3>Nominate</h3><p>A guest, manager or colleague sends the worker's name, hotel and reason on WhatsApp.</p></div></div>
+    <div class="step"><div class="num">2</div><div><h3>Verify</h3><p>HTEA confirms the worker, the hotel and the story behind the nomination.</p></div></div>
+    <div class="step"><div class="num">3</div><div><h3>Vote &amp; Judge</h3><p>Public voting and judges' review based on service, attitude and consistency.</p></div></div>
+    <div class="step"><div class="num">4</div><div><h3>Celebrate</h3><p>Winners receive the Golden Hand Award and are featured on Dahiru Obori Media.</p></div></div>
+  </div>
+</section>
+
+<section class="dark">
+  <h2>Know a Golden Hand?</h2>
+  <p>Nominate that worker today. One nomination can change a career and raise the standard of a whole hotel.</p>
+  <a class="btn" href="https://wa.me/234XXXXXXXXXX?text=I%20want%20to%20nominate%20someone%20for%20the%20Golden%20Hand%20Award" target="_blank" rel="noopener">Nominate on WhatsApp</a>
+</section>
+
+<footer>
+  <p><b>Golden Hand Award</b> • An HTEA Initiative</p>
+  <p>A Drecot Consults Company</p>
+  <p>Excellent hospitality is everybody's business.</p>
+  <p>© 2026 Drecot Consults. All rights reserved.</p>
+  <p><a href="golden-hand-challenge.html">The Golden Hand Challenge</a></p>
+</footer>
+
+</body>
+</html>
