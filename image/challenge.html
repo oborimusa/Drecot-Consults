@@ -1,1 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Golden Hand Challenge | Drecot Consults</title>
+    <meta name="description" content="The Golden Hand Challenge is a live skills battle for Nigerian hospitality workers — Live Cooking, Bed Making, and a cross-department crisis scenario. Not a beauty pageant.">
+    <link rel="icon" href="drecot-favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background: #0b1f3a; color: #ffffff; line-height: 1.6; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        a { text-decoration: none; }
 
+        /* ============================================================
+           NAVIGATION
+           ============================================================ */
+        nav {
+            background: #071426;
+            padding: 16px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+        }
+        .logo-img { width: 150px; height: auto; object-fit: contain; border-radius: 8px; display: block; }
+
+        .hamburger { display: none; font-size: 2rem; cursor: pointer; color: #D4AF37; user-select: none; }
+        .nav-links { display: flex; gap: 25px; align-items: center; }
+        .nav-links a { color: #ffffff; font-weight: 600; font-size: 0.9rem; transition: color 0.2s; }
+        .nav-links a:hover { color: #D4AF37; }
+        .nav-links a.active { color: #D4AF37; }
+        .nav-cta {
+            background: #D4AF37; color: #0b1f3a !important;
+            padding: 8px 20px; border-radius: 40px; font-weight: 700; transition: 0.2s;
+        }
+        .nav-cta:hover { background: #e6c04c; transform: scale(1.05); }
+
+        @media (max-width: 900px) {
+            .hamburger { display: block; }
+            .nav-links {
+                display: none; width: 100%; flex-direction: column; align-items: center;
+                gap: 15px; padding: 20px 0; background: #071426;
+                position: absolute; top: 70px; left: 0; z-index: 999;
+                border-bottom: 2px solid #D4AF37;
+            }
+            .nav-links.active { display: flex; }
+            .nav-links a { width: 100%; text-align: center; padding: 8px 0; }
+            .nav-cta { width: 80%; text-align: center; }
+        }
+
+        /* ============================================================
+           HERO
+           ============================================================ */
+        .hero {
+            background: linear-gradient(rgba(11, 31, 58, 0.85), rgba(11, 31, 58, 0.95)),
+                url('golden-hand.webp') center/cover no-repeat;
+            text-align: center;
+            padding: 100px 20px 80px;
+            border-bottom: 3px solid #D4AF37;
+        }
+        .hero .crown { font-size: 3rem; margin-bottom: 10px; display: block; }
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 900;
+            color: #D4AF37;
+            letter-spacing: 1px;
+            margin-bottom: 18px;
+            line-height: 1.15;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 720px;
+            margin: 0 auto 14px;
+            color: #dbe4f0;
+            line-height: 1.7;
+        }
+        .hero p strong { color: #D4AF37; }
+
+        @media (max-width: 700px) {
+            .hero h1 { font-size: 2.1rem; }
+            .hero p { font-size: 1rem; }
+        }
+
+        /* ============================================================
+           CONTAINER
+           ============================================================ */
+        .container { max-width: 1100px; margin: 0 auto; padding: 70px 20px; }
+        .section-title {
+            text-align: center;
+            font-size: 2.4rem;
+            color: #D4AF37;
+            margin-bottom: 12px;
+        }
+        .section-subtitle {
+            text-align: center;
+            color: #c7d3e3;
+            margin-bottom: 44px;
+            font-size: 1.05rem;
+            max-width: 720px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+        }
+
+        /* ============================================================
+           DEPARTMENT CARDS
+           ============================================================ */
+        .dept-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+        .dept-card {
+            background: #122a4a;
+            border-radius: 16px;
+            padding: 32px 28px;
+            border-top: 5px solid #D4AF37;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+        .dept-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5);
+        }
+        .dept-card h3 {
+            color: #D4AF37;
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+        .dept-card p {
+            color: #c7d3e3;
+            line-height: 1.7;
+            margin-bottom: 16px;
+        }
+        .dept-card .winner {
+            font-size: 0.95rem;
+            color: #ffffff;
+            border-top: 1px solid rgba(212, 175, 55, 0.35);
+            padding-top: 14px;
+        }
+        .dept-card .winner strong { color: #D4AF37; }
+
+        /* ============================================================
+           CRISIS SECTION
+           ============================================================ */
+        .crisis {
+            background: #071426;
+            border-radius: 16px;
+            padding: 44px 30px;
+            text-align: center;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            margin-top: 40px;
+        }
+        .crisis h2 { color: #D4AF37; font-size: 1.9rem; margin-bottom: 14px; }
+        .crisis p { color: #c7d3e3; max-width: 760px; margin: 0 auto; line-height: 1.8; }
+
+        /* ============================================================
+           HOW IT WORKS / STEPS
+           ============================================================ */
+        .steps { max-width: 860px; margin: 0 auto; }
+        .step {
+            background: #122a4a;
+            padding: 24px 28px;
+            border-radius: 14px;
+            margin-bottom: 16px;
+            display: flex;
+            gap: 18px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+        .num {
+            background: #D4AF37;
+            color: #0b1f3a;
+            font-weight: bold;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 1.1rem;
+        }
+        .step h3 { color: #ffffff; margin-bottom: 4px; font-size: 1.2rem; }
+        .step p { color: #c7d3e3; line-height: 1.65; }
+
+        /* ============================================================
+           PRIZES / RULES
+           ============================================================ */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+        }
+        .info-card {
+            background: #122a4a;
+            border-radius: 16px;
+            padding: 30px 26px;
+            border-left: 5px solid #D4AF37;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+        .info-card h3 { color: #D4AF37; margin-bottom: 12px; font-size: 1.3rem; }
+        .info-card ul { list-style: none; padding: 0; }
+        .info-card li { color: #c7d3e3; line-height: 1.9; padding-left: 22px; position: relative; }
+        .info-card li::before { content: "✔"; color: #D4AF37; position: absolute; left: 0; }
+
+        /* ============================================================
+           APPLY CTA
+           ============================================================ */
+        .apply {
+            background: linear-gradient(135deg, #122a4a, #0b1f3a);
+            border: 2px solid #D4AF37;
+            border-radius: 20px;
+            text-align: center;
+            padding: 60px 30px;
+            margin-top: 60px;
+        }
+        .apply h2 { color: #D4AF37; font-size: 2.2rem; margin-bottom: 14px; }
+        .apply p { color: #dbe4f0; max-width: 640px; margin: 0 auto 28px; line-height: 1.8; }
+        .btn {
+            display: inline-block;
+            background: #D4AF37;
+            color: #0b1f3a;
+            padding: 16px 36px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: transform 0.2s, background 0.2s;
+        }
+        .btn:hover { background: #e6c04c; transform: translateY(-2px); }
+        .btn.outline {
+            background: transparent;
+            color: #ffffff;
+            border: 2px solid #D4AF37;
+            margin-left: 12px;
+        }
+        .btn.outline:hover { background: #D4AF37; color: #0b1f3a; }
+
+        @media (max-width: 700px) {
+            .section-title { font-size: 1.8rem; }
+            .apply h2 { font-size: 1.6rem; }
+            .btn.outline { margin: 12px 0 0; }
+            .step { flex-direction: column; gap: 10px; }
+        }
+
+        /* ============================================================
+           FOOTER
+           ============================================================ */
+        footer {
+            background: #050f1f;
+            color: #c7d3e3;
+            text-align: center;
+            padding: 32px 20px;
+            line-height: 1.9;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(212, 175, 55, 0.25);
+        }
+        footer a { color: #D4AF37; }
+
+        /* ============================================================
+           WHATSAPP FLOAT
+           ============================================================ */
+        .wa-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #25D366;
+            color: white;
+            padding: 14px 20px;
+            border-radius: 50px;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            z-index: 999;
+            font-size: 0.95rem;
+        }
+        .wa-float:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav>
+        <div class="logo">
+            <a href="index.html" aria-label="Drecot Consults Home">
+                <img src="drecot-logo-dark-header.png" alt="Drecot Consults Logo" class="logo-img">
+            </a>
+        </div>
+        <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">☰</div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="brand.html">Our Brands</a>
+            <a href="challenge.html" class="active">Challenge</a>
+            <a href="golden-hand.html">Award</a>
+            <a href="#apply" class="nav-cta">Apply Now</a>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <header class="hero">
+        <span class="crown">👑</span>
+        <h1>The Golden Hand Challenge</h1>
+        <p><strong>Not a beauty pageant. A skills battle.</strong></p>
+        <p>Contestants compete in their specialized department, then face a cross-department crisis scenario — live, timed, and judged by professionals.</p>
+    </header>
+
+    <!-- ===== DEPARTMENTS ===== -->
+    <section class="container">
+        <h2 class="section-title">The Departments</h2>
+        <p class="section-subtitle">Every Golden Hand contender must prove skill in their own department before facing the crisis round.</p>
+
+        <div class="dept-grid">
+            <div class="dept-card">
+                <h3>🔥 Live Cooking</h3>
+                <p>Speed, hygiene, taste &amp; presentation. Judged by professional chefs under live conditions.</p>
+                <div class="winner"><strong>Winner:</strong> Master Chef Hand</div>
+            </div>
+
+            <div class="dept-card">
+                <h3>🛏️ Bed Making</h3>
+                <p>Speed, neatness &amp; 5-star standard. Timed live on stage with judges inspecting every fold.</p>
+                <div class="winner"><strong>Winner:</strong> Master of Housekeeping</div>
+            </div>
+
+            <div class="dept-card">
+                <h3>🍽️ Table Setting &amp; Service</h3>
+                <p>Precision, etiquette, and guest interaction. The hand that serves with grace under pressure.</p>
+                <div class="winner"><strong>Winner:</strong> Master of Service</div>
+            </div>
+
+            <div class="dept-card">
+                <h3>🛎️ Front Desk &amp; Reception</h3>
+                <p>Warmth, speed and problem-solving. Handling check-ins, complaints and first impressions live.</p>
+                <div class="winner"><strong>Winner:</strong> Master Receptionist</div>
+            </div>
+        </div>
+
+        <!-- CRISIS SCENARIO -->
+        <div class="crisis">
+            <h2>⚡ The Cross-Department Crisis</h2>
+            <p>After the department rounds, finalists face an unpredictable live crisis scenario that tests their ability to adapt, communicate and solve problems across different hotel departments. This is where true hospitality leaders separate themselves from the rest.</p>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="container" style="padding-top:0;">
+        <h2 class="section-title">How the Challenge Works</h2>
+        <p class="section-subtitle">Four rounds. Real skills. Real pressure.</p>
+
+        <div class="steps">
+            <div class="step">
+                <div class="num">1</div>
+                <div>
+                    <h3>Register</h3>
+                    <p>Hospitality workers apply individually or are nominated by their hotel. Registration is open to staff across Nigeria.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="num">2</div>
+                <div>
+                    <h3>Department Round</h3>
+                    <p>Each contestant competes in their specialized department — cooking, housekeeping, service, or reception — judged live by industry professionals.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="num">3</div>
+                <div>
+                    <h3>Crisis Scenario</h3>
+                    <p>Finalists face a cross-department crisis scenario designed to test leadership, speed, and composure under pressure.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="num">4</div>
+                <div>
+                    <h3>Crowning the Golden Hand</h3>
+                    <p>Winners in each department are crowned and honoured at the HTEA awards ceremony — and featured across Dahiru Obori Media.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRIZES & RULES ===== -->
+    <section class="container" style="padding-top:0;">
+        <h2 class="section-title">Prizes &amp; Rules</h2>
+        <p class="section-subtitle">What is at stake — and what is required of every contestant.</p>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>🏆 What Winners Get</h3>
+                <ul>
+                    <li>Department title (e.g. Master Chef Hand)</li>
+                    <li>Golden Hand Award &amp; certificate</li>
+                    <li>Recognition at HTEA ceremony</li>
+                    <li>Feature on Dahiru Obori Media</li>
+                    <li>Priority placement via HospitalityRecruit</li>
+                </ul>
+            </div>
+            <div class="info-card">
+                <h3>📋 Entry Rules</h3>
+                <ul>
+                    <li>Must work in hospitality (hotel, restaurant, event)</li>
+                    <li>One entry per contestant</li>
+                    <li>Competition is live — no pre-cooked submissions</li>
+                    <li>Judges' decisions are final</li>
+                    <li>Contestants must provide their own tools where required</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== APPLY ===== -->
+    <section class="container" id="apply" style="padding-top:0;">
+        <div class="apply">
+            <h2>Think You Have What It Takes?</h2>
+            <p>Register today or nominate a worker from your hotel. One challenge can change a career — and raise the standard of an entire hotel.</p>
+            <a class="btn" href="https://wa.me/2348039661354?text=I%20want%20to%20register%20for%20The%20Golden%20Hand%20Challenge" target="_blank" rel="noopener">Register on WhatsApp</a>
+            <a class="btn outline" href="golden-hand.html">See the Golden Hand Award</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p><b>The Golden Hand Challenge</b> — An HTEA Initiative by Drecot Consults</p>
+        <p>Not a beauty pageant. A skills battle.</p>
+        <p>© 2026 Drecot Consults. All rights reserved.</p>
+        <p><a href="index.html">Home</a> • <a href="about.html">About</a> • <a href="golden-hand.html">Golden Hand Award</a></p>
+    </footer>
+
+    <!-- ===== WHATSAPP FLOAT ===== -->
+    <a href="https://wa.me/2348039661354?text=Hello%20Drecot%20Consults!%20I%20want%20to%20know%20more%20about%20The%20Golden%20Hand%20Challenge" target="_blank" rel="noopener" class="wa-float" aria-label="Chat with Drecot Consults on WhatsApp">
+        💬 Chat with us
+    </a>
+
+    <!-- ===== JS ===== -->
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("navLinks");
+            menu.classList.toggle("active");
+        }
+    </script>
+
+</body>
+</html>
