@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Golden Hand Challenge | Drecot Consults</title>
-    <meta name="description" content="The Golden Hand Challenge is a live skills battle for Nigerian hospitality workers — Live Cooking, Bed Making, and a cross-department crisis scenario. Not a beauty pageant.">
+    <title>The Golden Hand | Challenge &amp; Award | Drecot Consults</title>
+    <meta name="description" content="The Golden Hand is a live skills battle and an award honouring excellent hotel and restaurant staff in Nigeria. An HTEA initiative by Drecot Consults.">
     <link rel="icon" href="drecot-favicon.png">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
@@ -60,10 +60,11 @@
            HERO
            ============================================================ */
         .hero {
-            background: linear-gradient(rgba(11, 31, 58, 0.85), rgba(11, 31, 58, 0.95)),
+            background:
+                linear-gradient(rgba(11, 31, 58, 0.45), rgba(11, 31, 58, 0.85)),
                 url('golden-hand.webp') center/cover no-repeat;
             text-align: center;
-            padding: 100px 20px 80px;
+            padding: 110px 20px 90px;
             border-bottom: 3px solid #D4AF37;
         }
         .hero .crown { font-size: 3rem; margin-bottom: 10px; display: block; }
@@ -74,13 +75,15 @@
             letter-spacing: 1px;
             margin-bottom: 18px;
             line-height: 1.15;
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
         }
         .hero p {
             font-size: 1.2rem;
-            max-width: 720px;
+            max-width: 760px;
             margin: 0 auto 14px;
-            color: #dbe4f0;
+            color: #f2f5fa;
             line-height: 1.7;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
         }
         .hero p strong { color: #D4AF37; }
 
@@ -104,11 +107,30 @@
             color: #c7d3e3;
             margin-bottom: 44px;
             font-size: 1.05rem;
-            max-width: 720px;
+            max-width: 740px;
             margin-left: auto;
             margin-right: auto;
             line-height: 1.7;
         }
+
+        /* ============================================================
+           HOW IT FITS TOGETHER
+           ============================================================ */
+        .explain-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-bottom: 20px;
+        }
+        .explain-card {
+            background: #122a4a;
+            border-radius: 16px;
+            padding: 32px 28px;
+            border-top: 5px solid #D4AF37;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        }
+        .explain-card h3 { color: #D4AF37; font-size: 1.4rem; margin-bottom: 12px; }
+        .explain-card p { color: #c7d3e3; line-height: 1.75; }
 
         /* ============================================================
            DEPARTMENT CARDS
@@ -130,16 +152,8 @@
             transform: translateY(-6px);
             box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5);
         }
-        .dept-card h3 {
-            color: #D4AF37;
-            font-size: 1.5rem;
-            margin-bottom: 12px;
-        }
-        .dept-card p {
-            color: #c7d3e3;
-            line-height: 1.7;
-            margin-bottom: 16px;
-        }
+        .dept-card h3 { color: #D4AF37; font-size: 1.5rem; margin-bottom: 12px; }
+        .dept-card p { color: #c7d3e3; line-height: 1.7; margin-bottom: 16px; }
         .dept-card .winner {
             font-size: 0.95rem;
             color: #ffffff;
@@ -149,7 +163,7 @@
         .dept-card .winner strong { color: #D4AF37; }
 
         /* ============================================================
-           CRISIS SECTION
+           CRISIS
            ============================================================ */
         .crisis {
             background: #071426;
@@ -163,7 +177,7 @@
         .crisis p { color: #c7d3e3; max-width: 760px; margin: 0 auto; line-height: 1.8; }
 
         /* ============================================================
-           HOW IT WORKS / STEPS
+           STEPS
            ============================================================ */
         .steps { max-width: 860px; margin: 0 auto; }
         .step {
@@ -192,7 +206,7 @@
         .step p { color: #c7d3e3; line-height: 1.65; }
 
         /* ============================================================
-           PRIZES / RULES
+           AWARD CATEGORIES / INFO CARDS
            ============================================================ */
         .info-grid {
             display: grid;
@@ -300,22 +314,38 @@
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
             <a href="brand.html">Our Brands</a>
-            <a href="challenge.html" class="active">Challenge</a>
-            <a href="golden-hand.html">Award</a>
-            <a href="#apply" class="nav-cta">Apply Now</a>
+            <a href="golden-hand.html" class="active">Golden Hand</a>
+            <a href="#apply" class="nav-cta">Apply / Nominate</a>
         </div>
     </nav>
 
     <!-- ===== HERO ===== -->
     <header class="hero">
         <span class="crown">👑</span>
-        <h1>The Golden Hand Challenge</h1>
+        <h1>The Golden Hand</h1>
         <p><strong>Not a beauty pageant. A skills battle.</strong></p>
-        <p>Contestants compete in their specialized department, then face a cross-department crisis scenario — live, timed, and judged by professionals.</p>
+        <p>Contestants compete live in their specialized department, then face a cross-department crisis scenario. Winners are crowned with the Golden Hand Award — an HTEA honour for excellence in Nigerian hospitality.</p>
     </header>
 
-    <!-- ===== DEPARTMENTS ===== -->
+    <!-- ===== HOW IT FITS TOGETHER ===== -->
     <section class="container">
+        <h2 class="section-title">Challenge &amp; Award — One Initiative</h2>
+        <p class="section-subtitle">The Golden Hand is both a live competition and a mark of honour. Here is how the two connect.</p>
+
+        <div class="explain-grid">
+            <div class="explain-card">
+                <h3>⚔️ The Golden Hand Challenge</h3>
+                <p>A live skills competition. Hospitality workers prove their speed, precision and composure in their department, then face an unpredictable cross-department crisis scenario judged by professionals.</p>
+            </div>
+            <div class="explain-card">
+                <h3>🏅 The Golden Hand Award</h3>
+                <p>An HTEA honour for excellence. Winners of the Challenge — and outstanding staff nominated from hotels across Nigeria — receive the Golden Hand Award and department titles.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DEPARTMENTS ===== -->
+    <section class="container" style="padding-top:0;">
         <h2 class="section-title">The Departments</h2>
         <p class="section-subtitle">Every Golden Hand contender must prove skill in their own department before facing the crisis round.</p>
 
@@ -345,7 +375,6 @@
             </div>
         </div>
 
-        <!-- CRISIS SCENARIO -->
         <div class="crisis">
             <h2>⚡ The Cross-Department Crisis</h2>
             <p>After the department rounds, finalists face an unpredictable live crisis scenario that tests their ability to adapt, communicate and solve problems across different hotel departments. This is where true hospitality leaders separate themselves from the rest.</p>
@@ -354,15 +383,15 @@
 
     <!-- ===== HOW IT WORKS ===== -->
     <section class="container" style="padding-top:0;">
-        <h2 class="section-title">How the Challenge Works</h2>
+        <h2 class="section-title">How It Works</h2>
         <p class="section-subtitle">Four rounds. Real skills. Real pressure.</p>
 
         <div class="steps">
             <div class="step">
                 <div class="num">1</div>
                 <div>
-                    <h3>Register</h3>
-                    <p>Hospitality workers apply individually or are nominated by their hotel. Registration is open to staff across Nigeria.</p>
+                    <h3>Register or Nominate</h3>
+                    <p>Hospitality workers register themselves, or hotels nominate outstanding staff to compete or receive the Award.</p>
                 </div>
             </div>
             <div class="step">
@@ -383,61 +412,62 @@
                 <div class="num">4</div>
                 <div>
                     <h3>Crowning the Golden Hand</h3>
-                    <p>Winners in each department are crowned and honoured at the HTEA awards ceremony — and featured across Dahiru Obori Media.</p>
+                    <p>Winners are crowned with department titles (Master Chef Hand, Master of Housekeeping, etc.) and honoured at the HTEA ceremony.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ===== PRIZES & RULES ===== -->
+    <!-- ===== AWARD CATEGORIES ===== -->
     <section class="container" style="padding-top:0;">
-        <h2 class="section-title">Prizes &amp; Rules</h2>
-        <p class="section-subtitle">What is at stake — and what is required of every contestant.</p>
+        <h2 class="section-title">The Golden Hand Award</h2>
+        <p class="section-subtitle">Beyond the Challenge, HTEA honours outstanding staff across every hotel department.</p>
 
         <div class="info-grid">
             <div class="info-card">
-                <h3>🏆 What Winners Get</h3>
+                <h3>🏅 Award Categories</h3>
                 <ul>
-                    <li>Department title (e.g. Master Chef Hand)</li>
-                    <li>Golden Hand Award &amp; certificate</li>
-                    <li>Recognition at HTEA ceremony</li>
-                    <li>Feature on Dahiru Obori Media</li>
-                    <li>Priority placement via HospitalityRecruit</li>
+                    <li>Golden Receptionist</li>
+                    <li>Golden Housekeeper</li>
+                    <li>Golden Chef</li>
+                    <li>Golden Waiter / Waitress</li>
+                    <li>Golden Bartender</li>
+                    <li>Golden Security / Porter</li>
                 </ul>
             </div>
             <div class="info-card">
-                <h3>📋 Entry Rules</h3>
+                <h3>🏆 What Winners Get</h3>
                 <ul>
-                    <li>Must work in hospitality (hotel, restaurant, event)</li>
-                    <li>One entry per contestant</li>
-                    <li>Competition is live — no pre-cooked submissions</li>
-                    <li>Judges' decisions are final</li>
-                    <li>Contestants must provide their own tools where required</li>
+                    <li>Department title &amp; Golden Hand Award</li>
+                    <li>Recognition at HTEA ceremony</li>
+                    <li>Feature on Dahiru Obori Media</li>
+                    <li>Priority placement via HospitalityRecruit</li>
+                    <li>Career boost across the industry</li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <!-- ===== APPLY ===== -->
+    <!-- ===== APPLY / NOMINATE ===== -->
     <section class="container" id="apply" style="padding-top:0;">
         <div class="apply">
-            <h2>Think You Have What It Takes?</h2>
-            <p>Register today or nominate a worker from your hotel. One challenge can change a career — and raise the standard of an entire hotel.</p>
-            <a class="btn" href="https://wa.me/2348039661354?text=I%20want%20to%20register%20for%20The%20Golden%20Hand%20Challenge" target="_blank" rel="noopener">Register on WhatsApp</a>
-            <a class="btn outline" href="golden-hand.html">See the Golden Hand Award</a>
+            <h2>Ready to Compete or Nominate?</h2>
+            <p>Register for the Golden Hand Challenge, or nominate a worker from your hotel for the Golden Hand Award. One step can change a career — and raise the standard of an entire hotel.</p>
+            <a class="btn" href="https://wa.me/2348039661354?text=I%20want%20to%20register%20for%20The%20Golden%20Hand%20Challenge" target="_blank" rel="noopener">Register for the Challenge</a>
+            <a class="btn outline" href="https://wa.me/2348039661354?text=I%20want%20to%20nominate%20someone%20for%20The%20Golden%20Hand%20Award" target="_blank" rel="noopener">Nominate a Worker</a>
         </div>
     </section>
 
     <!-- ===== FOOTER ===== -->
     <footer>
-        <p><b>The Golden Hand Challenge</b> — An HTEA Initiative by Drecot Consults</p>
+        <p><b>The Golden Hand</b> — A Challenge &amp; Award Initiative by HTEA / Drecot Consults</p>
         <p>Not a beauty pageant. A skills battle.</p>
         <p>© 2026 Drecot Consults. All rights reserved.</p>
-        <p><a href="index.html">Home</a> • <a href="about.html">About</a> • <a href="golden-hand.html">Golden Hand Award</a></p>
+        <p><a href="index.html">Home</a> • <a href="about.html">About</a> • <a href="brand.html">Our Brands</a></p>
     </footer>
 
     <!-- ===== WHATSAPP FLOAT ===== -->
-    <a href="https://wa.me/2348039661354?text=Hello%20Drecot%20Consults!%20I%20want%20to%20know%20more%20about%20The%20Golden%20Hand%20Challenge" target="_blank" rel="noopener" class="wa-float" aria-label="Chat with Drecot Consults on WhatsApp">
+    <a href="https://wa.me/2348039661354?text=Hello%20Drecot%20Consults!%20I%20want%20to%20know%20more%20about%20The%20Golden%20Hand" target="_blank" rel="noopener" class="wa-float" aria-label="Chat with Drecot Consults on WhatsApp">
         💬 Chat with us
     </a>
 
