@@ -3,35 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact – Drecot Consults | Parent Company of Kwashate & HospitalityRecruit</title>
-    <!-- Luxury Fonts -->
+    <title>Contact Us | Drecot Consults</title>
+    <meta name="description" content="Contact Drecot Consults — parent company of Dahiru Obori Media, HospitalityRecruit, One Stack Agency and HTEA. Phone, WhatsApp, email and inquiry form.">
+    <link rel="icon" href="drecot-favicon.png">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
-        /* ============================================================
-           RESET & BASE
-           ============================================================ */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background: #f8f7f4;
-            color: #1a1a2e;
-            line-height: 1.6;
-        }
-
-        h1,
-        h2,
-        h3,
-        h4 {
-            font-family: 'Playfair Display', serif;
-        }
-        a {
-            text-decoration: none;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background: #f8f7f4; color: #1a1a2e; line-height: 1.6; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        a { text-decoration: none; }
 
         /* ============================================================
            NAVIGATION
@@ -45,320 +26,117 @@
             align-items: center;
             flex-wrap: wrap;
             box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
-            position: relative;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
         }
-
-        nav .logo {
-            font-size: 1.6rem;
-            font-weight: 700;
-            letter-spacing: 1px;
-        }
-         .logo-img {
-            width: 150px;
-            height: auto;
-            object-fit: contain;
-            border-radius: 8px;
-        } 
-
-        nav .logo span {
-            color: #D4AF37;
-        }
-
-        .logo-sub {
-            font-size: 0.65rem;
-            color: #aab0b8;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            display: block;
-            font-weight: 400;
-            font-family: 'Inter', sans-serif;
-            margin-top: -2px;
-        }
-
-        .hamburger {
-            display: none;
-            font-size: 2rem;
-            cursor: pointer;
-            color: #D4AF37;
-            user-select: none;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 25px;
-            align-items: center;
-        }
-
-        .nav-links a {
-            color: #ffffff;
-            font-weight: 600;
-            font-size: 0.9rem;
-            transition: color 0.2s;
-        }
-
-        .nav-links a:hover {
-            color: #D4AF37;
-        }
-
-        .nav-links a.active {
-            color: #D4AF37;
-        }
-
+        .logo-img { width: 150px; height: auto; object-fit: contain; border-radius: 8px; display: block; }
+        .hamburger { display: none; font-size: 2rem; cursor: pointer; color: #D4AF37; user-select: none; }
+        .nav-links { display: flex; gap: 25px; align-items: center; }
+        .nav-links a { color: #ffffff; font-weight: 600; font-size: 0.9rem; transition: color 0.2s; }
+        .nav-links a:hover { color: #D4AF37; }
+        .nav-links a.active { color: #D4AF37; }
         .nav-cta {
-            background: #D4AF37;
-            color: #1A1A2E !important;
-            padding: 8px 20px;
-            border-radius: 40px;
-            font-weight: 700;
-            transition: 0.2s;
+            background: #D4AF37; color: #1A1A2E !important;
+            padding: 8px 20px; border-radius: 40px; font-weight: 700; transition: 0.2s;
         }
+        .nav-cta:hover { background: #e6c04c; transform: scale(1.05); }
 
-        .nav-cta:hover {
-            background: #e6c04c;
-            transform: scale(1.05);
-        }
-
-        @media (max-width: 768px) {
-            .hamburger {
-                display: block;
-            }
+        @media (max-width: 900px) {
+            .hamburger { display: block; }
             .nav-links {
-                display: none;
-                width: 100%;
-                flex-direction: column;
-                align-items: center;
-                gap: 15px;
-                padding: 20px 0;
-                background: #1A1A2E;
-                position: absolute;
-                top: 70px;
-                left: 0;
-                z-index: 999;
+                display: none; width: 100%; flex-direction: column; align-items: center;
+                gap: 15px; padding: 20px 0; background: #1A1A2E;
+                position: absolute; top: 70px; left: 0; z-index: 999;
                 border-bottom: 2px solid #D4AF37;
             }
-            .nav-links.active {
-                display: flex;
-            }
-            .nav-links a {
-                width: 100%;
-                text-align: center;
-                padding: 8px 0;
-            }
-            .nav-cta {
-                width: 80%;
-                text-align: center;
-            }
+            .nav-links.active { display: flex; }
+            .nav-links a { width: 100%; text-align: center; padding: 8px 0; }
+            .nav-cta { width: 80%; text-align: center; }
+            .logo-img { width: 120px; }
         }
 
         /* ============================================================
-           HERO HEADER
+           HERO
            ============================================================ */
         .page-header {
             background: linear-gradient(rgba(26, 26, 46, 0.88), rgba(26, 26, 46, 0.95)),
-                url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80');
-            background-size: cover;
-            background-position: center;
+                url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80') center/cover;
             color: #ffffff;
             padding: 100px 20px 60px;
             text-align: center;
         }
-
-        .page-header h1 {
-            font-size: 3rem;
-            font-weight: 700;
-            margin-bottom: 12px;
-        }
-
-        .page-header h1 span {
-            color: #D4AF37;
-        }
-
-        .page-header .tagline {
-            font-size: 1.1rem;
-            max-width: 650px;
-            margin: 0 auto;
-            opacity: 0.9;
-            line-height: 1.7;
-        }
-
-        .page-header .tagline strong {
-            color: #D4AF37;
-        }
+        .page-header h1 { font-size: 3rem; font-weight: 700; margin-bottom: 12px; }
+        .page-header h1 span { color: #D4AF37; }
+        .page-header .tagline { font-size: 1.1rem; max-width: 720px; margin: 0 auto; opacity: 0.95; line-height: 1.7; }
+        .page-header .tagline strong { color: #D4AF37; }
 
         @media (max-width: 700px) {
-            .page-header h1 {
-                font-size: 2.2rem;
-            }
-            .page-header .tagline {
-                font-size: 1rem;
-            }
+            .page-header h1 { font-size: 2.2rem; }
+            .page-header .tagline { font-size: 1rem; }
         }
 
         /* ============================================================
            CONTAINER
            ============================================================ */
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 60px 20px;
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 2.4rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-            color: #1A1A2E;
-        }
-
-        .section-title span {
-            color: #D4AF37;
-        }
-
-        .section-subtitle {
-            text-align: center;
-            color: #7f8c8d;
-            margin-bottom: 40px;
-            font-size: 1.1rem;
-        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 60px 20px; }
 
         /* ============================================================
            CONTENT CARDS
            ============================================================ */
         .content-card {
-            background: #ffffff;
-            border-radius: 16px;
-            padding: 40px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-            margin-bottom: 30px;
+            background: #ffffff; border-radius: 16px; padding: 40px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); margin-bottom: 30px;
             border: 1px solid #eef2f7;
         }
-
-        .content-card h3 {
-            color: #1A1A2E;
-            font-size: 1.6rem;
-            margin-bottom: 16px;
-        }
-
-        .content-card h3 span {
-            color: #D4AF37;
-        }
-
-        .content-card p {
-            color: #2c3e50;
-            font-size: 1.05rem;
-            margin-bottom: 16px;
-            line-height: 1.8;
-        }
+        .content-card h3 { color: #1A1A2E; font-size: 1.6rem; margin-bottom: 16px; }
+        .content-card h3 span { color: #D4AF37; }
+        .content-card p { color: #2c3e50; font-size: 1.05rem; margin-bottom: 16px; line-height: 1.8; }
 
         /* ============================================================
            CONTACT GRID
            ============================================================ */
         .contact-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-            margin: 20px 0;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px; margin: 20px 0 40px;
         }
-
         .contact-method {
-            background: #f8f9fa;
-            border-radius: 16px;
-            padding: 30px 20px;
-            text-align: center;
-            border: 1px solid #eef2f7;
-            transition: 0.3s;
+            background: #f8f9fa; border-radius: 16px; padding: 30px 20px; text-align: center;
+            border: 1px solid #eef2f7; transition: 0.3s;
         }
-
         .contact-method:hover {
             transform: translateY(-4px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
             border-color: #D4AF37;
         }
-
-        .contact-method .icon {
-            font-size: 2.5rem;
-            display: block;
-            margin-bottom: 12px;
-        }
-
-        .contact-method h4 {
-            color: #1A1A2E;
-            font-size: 1.2rem;
-            margin-bottom: 4px;
-            font-family: 'Inter', sans-serif;
-            font-weight: 700;
-        }
-
-        .contact-method p {
-            color: #7f8c8d;
-            font-size: 0.95rem;
-        }
-
-        .contact-method a {
-            color: #D4AF37;
-            font-weight: 600;
-        }
-
-        .contact-method a:hover {
-            text-decoration: underline;
-        }
+        .contact-method .icon { font-size: 2.5rem; display: block; margin-bottom: 12px; }
+        .contact-method h4 { color: #1A1A2E; font-size: 1.2rem; margin-bottom: 4px; font-family: 'Inter', sans-serif; font-weight: 700; }
+        .contact-method p { color: #7f8c8d; font-size: 0.95rem; }
+        .contact-method a { color: #D4AF37; font-weight: 600; }
+        .contact-method a:hover { text-decoration: underline; }
 
         /* ============================================================
-           FORM STYLES
+           FORM
            ============================================================ */
         .form-container {
-            background: #ffffff;
-            border-radius: 16px;
-            padding: 40px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-            border: 1px solid #eef2f7;
-            max-width: 600px;
-            margin: 20px auto;
+            background: #ffffff; border-radius: 16px; padding: 40px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); border: 1px solid #eef2f7;
+            max-width: 600px; margin: 20px auto;
         }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        .form-group label {
-            display: block;
-            font-weight: 600;
-            margin-bottom: 6px;
-            color: #1A1A2E;
-            font-size: 0.95rem;
-        }
-
-        .form-group label .required {
-            color: #e94560;
-        }
-
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; font-weight: 600; margin-bottom: 6px; color: #1A1A2E; font-size: 0.95rem; }
+        .form-group label .required { color: #e94560; }
         .form-group input,
         .form-group textarea,
         .form-group select {
-            width: 100%;
-            padding: 12px 16px;
-            border: 1px solid #cbd5e1;
-            border-radius: 10px;
-            font-family: 'Inter', sans-serif;
-            font-size: 1rem;
-            background: #f8f9fa;
-            transition: 0.2s;
-            color: #1a1a2e;
+            width: 100%; padding: 12px 16px; border: 1px solid #cbd5e1;
+            border-radius: 10px; font-family: 'Inter', sans-serif; font-size: 1rem;
+            background: #f8f9fa; transition: 0.2s; color: #1a1a2e;
         }
-
         .form-group input:focus,
         .form-group textarea:focus,
-        .form-group select:focus {
-            outline: 2px solid #D4AF37;
-            background: #ffffff;
-        }
-
-        .form-group textarea {
-            height: 120px;
-            resize: vertical;
-        }
-
+        .form-group select:focus { outline: 2px solid #D4AF37; background: #ffffff; }
+        .form-group textarea { height: 120px; resize: vertical; }
         .form-group select {
             appearance: none;
             background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%237f8c8d' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
@@ -368,132 +146,93 @@
         }
 
         .btn-submit {
-            background: #D4AF37;
-            color: #1A1A2E;
-            border: none;
-            padding: 14px 36px;
-            border-radius: 50px;
-            font-weight: 700;
-            font-size: 1rem;
-            cursor: pointer;
-            width: 100%;
+            background: #D4AF37; color: #1A1A2E; border: none;
+            padding: 14px 36px; border-radius: 50px;
+            font-weight: 700; font-size: 1rem; cursor: pointer; width: 100%;
             transition: 0.2s;
             box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
         }
-
         .btn-submit:hover {
             transform: translateY(-3px);
             box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
             background: #e6c04c;
         }
-
-        .form-footer {
-            font-size: 0.8rem;
-            color: #7f8c8d;
-            text-align: center;
-            margin-top: 12px;
-        }
+        .form-footer { font-size: 0.8rem; color: #7f8c8d; text-align: center; margin-top: 12px; }
 
         /* ============================================================
-           WHATSAPP FLOATING BUTTON
+           WHATSAPP FLOAT
            ============================================================ */
         .wa-float {
-            position: fixed;
-            bottom: 24px;
-            right: 24px;
-            background: #25D366;
-            color: white;
-            padding: 14px 20px;
-            border-radius: 50px;
-            font-weight: 700;
-            text-decoration: none;
+            position: fixed; bottom: 24px; right: 24px; background: #25D366; color: white;
+            padding: 14px 20px; border-radius: 50px; font-weight: 700;
             box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            z-index: 999;
-            font-size: 0.95rem;
+            display: flex; align-items: center; gap: 8px; z-index: 999; font-size: 0.95rem;
         }
-
-        .wa-float:hover {
-            transform: scale(1.05);
-        }
+        .wa-float:hover { transform: scale(1.05); }
 
         /* ============================================================
-           RESPONSIVE
+           FOOTER
            ============================================================ */
+        footer {
+            background: #071426; color: #dbe4f0; text-align: center;
+            padding: 30px 20px; line-height: 1.9; font-size: 0.9rem;
+        }
+        footer a { color: #D4AF37; }
+
         @media (max-width: 700px) {
-            .section-title {
-                font-size: 1.8rem;
-            }
-            .content-card {
-                padding: 24px 18px;
-            }
-            .content-card h3 {
-                font-size: 1.3rem;
-            }
-            .form-container {
-                padding: 24px 18px;
-            }
-            .wa-float {
-                padding: 12px 16px;
-                font-size: 0.85rem;
-            }
+            .content-card { padding: 24px 18px; }
+            .content-card h3 { font-size: 1.3rem; }
+            .form-container { padding: 24px 18px; }
+            .wa-float { padding: 12px 16px; font-size: 0.85rem; }
+            .contact-grid { margin-bottom: 60px; }
         }
     </style>
 </head>
 <body>
 
     <!-- ===== NAVIGATION ===== -->
-     <nav>
+    <nav>
         <div class="logo">
-            <a href="index.html" class="logo-link">
-                <!-- LOGO IMAGE -->
-                <img src="image/drecot-logo.png" alt="Drecot Consults Logo" class="logo-img">
-                
-                <!-- TEXT BESIDE IT -->
-                <!-- <div class="logo-text">
-                    <span class="brand-name">Drecot <span class="gold">Consults</span></span>
-                    <span class="logo-sub">Parent Company</span>
-                </div> -->
+            <a href="index.html" class="logo-link" aria-label="Drecot Consults Home">
+                <img src="image/IMG-20261225-WA4824.jpg" alt="Drecot Consults Logo" class="logo-img">
             </a>
         </div>
-        <div class="hamburger" onclick="toggleMenu()">☰</div>
+        <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">☰</div>
         <div class="nav-links" id="navLinks">
-            <a href="index.html" class="active">Home</a>
+            <a href="index.html">Home</a>
             <a href="about.html">About</a>
-            <a href="services.html">Services</a>
-            <a href="contac.html" class="nav-cta">Contact Us</a>
+            <a href="brand.html">Our Brands</a>
+            <a href="golden-hand.html">Golden Hand</a>
+            <a href="contact.html" class="nav-cta active">Contact Us</a>
         </div>
     </nav>
 
-    <!-- ===== HERO HEADER ===== -->
+    <!-- ===== HERO ===== -->
     <header class="page-header">
         <h1>Contact <span>Us</span></h1>
         <p class="tagline">
             Have a project in mind? Let's discuss how <strong>Drecot Consults</strong>
-            and our subsidiaries – <strong>Kwashate</strong> and <strong>HospitalityRecruit</strong> –
-            can help you.
+            — and our brands <strong>HospitalityRecruit</strong>, <strong>One Stack Agency</strong>,
+            <strong>HTEA</strong> and <strong>Dahiru Obori Media</strong> — can help you.
         </p>
     </header>
 
-    <!-- ===== MAIN CONTENT ===== -->
-    <section class="container">
+    <!-- ===== MAIN ===== -->
+    <section class="container" id="contact">
 
-        <!-- ===== INTRODUCTION ===== -->
         <div class="content-card">
             <h3>📬 <span>Get In Touch</span></h3>
             <p>
                 We are ready to help you elevate your hospitality business. Whether you need
-                professional staff, event management, or strategic consulting, our team is just
-                a message away.
+                trained staff, a booking website, media exposure, awards recognition, or strategic consulting,
+                our team is just a message away.
             </p>
             <p style="font-weight: 600; color: #D4AF37;">
                 We respond to all inquiries within 24 hours.
             </p>
         </div>
 
-        <!-- ===== CONTACT METHODS ===== -->
+        <!-- CONTACT METHODS -->
         <div class="contact-grid">
             <div class="contact-method">
                 <span class="icon">📞</span>
@@ -503,7 +242,7 @@
             <div class="contact-method">
                 <span class="icon">📱</span>
                 <h4>WhatsApp</h4>
-                <p><a href="https://wa.me/2348039661354">Chat with us instantly</a></p>
+                <p><a href="https://wa.me/2348039661354?text=Hello%20Drecot%20Consults!%20I%20need%20more%20information." target="_blank" rel="noopener">Chat with us instantly</a></p>
             </div>
             <div class="contact-method">
                 <span class="icon">📧</span>
@@ -517,7 +256,7 @@
             </div>
         </div>
 
-        <!-- ===== CONTACT FORM ===== -->
+        <!-- CONTACT FORM -->
         <div class="content-card">
             <h3 style="text-align: center;">✍️ <span>Send Us a Message</span></h3>
             <p style="text-align: center; color: #7f8c8d; margin-bottom: 20px;">
@@ -539,26 +278,24 @@
                         <input type="tel" id="phone" name="phone" placeholder="e.g. 0803 966 1354" required>
                     </div>
                     <div class="form-group">
-                        <label for="service">Service Interested In</label>
+                        <label for="service">What do you need help with?</label>
                         <select id="service" name="service">
-                            <option value="">Select a service...</option>
-                            <option value="staffing">Hospitality Staffing</option>
-                            <option value="event-management">Event Management</option>
-                            <option value="tourism-consulting">Tourism Consulting</option>
-                            <option value="corporate-training">Corporate Training</option>
-                            <option value="project-management">Project Management</option>
-                            <option value="partnerships">Strategic Partnerships</option>
-                            <option value="kwashate">Kwashate Awards</option>
-                            <option value="other">Other / Not Sure</option>
+                            <option value="">Select an option...</option>
+                            <option value="hospitality-recruit">Hire trained staff (HospitalityRecruit)</option>
+                            <option value="one-stack">Website / booking system (One Stack Agency)</option>
+                            <option value="media">Media / feature (Dahiru Obori Media)</option>
+                            <option value="htea">HTEA Award / nomination</option>
+                            <option value="golden-hand">Golden Hand Challenge / Award</option>
+                            <option value="kwashate">Kwashate (Kwara State Hospitality &amp; Tourism Expo)</option>
+                            <option value="consulting">General hospitality consulting</option>
+                            <option value="other">Other / Not sure</option>
                         </select>
                     </div>
                     <div class="form-group">
                         <label for="message">Your Message <span class="required">*</span></label>
                         <textarea id="message" name="message" placeholder="Tell us about your project or inquiry..." required></textarea>
                     </div>
-                    <button type="submit" class="btn-submit">
-                        <i class="fas fa-paper-plane"></i> Send Message
-                    </button>
+                    <button type="submit" class="btn-submit">Send Message</button>
                 </form>
                 <p class="form-footer">
                     We respect your privacy. Your information will not be shared.
@@ -567,12 +304,20 @@
         </div>
     </section>
 
-    <!-- ===== FLOATING WHATSAPP BUTTON ===== -->
-    <a href="https://wa.me/2348039661354?text=Hello%20Drecot%20Consults!%20I%20need%20more%20information." class="wa-float">
+    <!-- ===== FLOATING WHATSAPP ===== -->
+    <a href="https://wa.me/2348039661354?text=Hello%20Drecot%20Consults!%20I%20need%20more%20information."
+       target="_blank" rel="noopener" class="wa-float" aria-label="Chat with Drecot Consults on WhatsApp">
         💬 Chat with us
     </a>
 
-    <!-- ===== JAVASCRIPT ===== -->
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p><b>Drecot Consults</b> — Training • Recruitment • Digital Systems • Awards</p>
+        <p>Excellent hospitality is everybody's business.</p>
+        <p>© 2026 Drecot Consults. All rights reserved.</p>
+        <p><a href="index.html">Home</a> • <a href="about.html">About</a> • <a href="brand.html">Our Brands</a> • <a href="golden-hand.html">Golden Hand</a></p>
+    </footer>
+
     <script>
         function toggleMenu() {
             var menu = document.getElementById("navLinks");
