@@ -3,35 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About – Drecot Consults | Parent Company of Kwashate & HospitalityRecruit</title>
-    <!-- Luxury Fonts -->
+    <title>About Drecot Consults | Hospitality, Recruitment, Media &amp; Awards in Nigeria</title>
+    <meta name="description" content="Drecot Consults is the parent company behind Kwashate, HospitalityRecruit, Dahiru Obori Media, One Stack Agency and HTEA. Building excellence in Nigerian hospitality.">
+    <link rel="icon" href="drecot-favicon.png">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
-        /* ============================================================
-           RESET & BASE
-           ============================================================ */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background: #f8f7f4;
-            color: #1a1a2e;
-            line-height: 1.6;
-        }
-
-        h1,
-        h2,
-        h3,
-        h4 {
-            font-family: 'Playfair Display', serif;
-        }
-        a {
-            text-decoration: none;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background: #f8f7f4; color: #1a1a2e; line-height: 1.6; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        a { text-decoration: none; }
 
         /* ============================================================
            NAVIGATION
@@ -45,113 +26,45 @@
             align-items: center;
             flex-wrap: wrap;
             box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
-            position: relative;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
         }
-
-        nav .logo {
-            font-size: 1.6rem;
-            font-weight: 700;
-            letter-spacing: 1px;
-        }
-         .logo-img {
-            width: 150px;
-            height: auto;
-            object-fit: contain;
-            border-radius: 8px;
-        } 
-
-        nav .logo span {
-            color: #D4AF37;
-        }
-
+        nav .logo { font-size: 1.6rem; font-weight: 700; letter-spacing: 1px; }
+        .logo-img { width: 150px; height: auto; object-fit: contain; border-radius: 8px; display: block; }
+        nav .logo span { color: #D4AF37; }
         .logo-sub {
-            font-size: 0.65rem;
-            color: #aab0b8;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            display: block;
-            font-weight: 400;
-            font-family: 'Inter', sans-serif;
-            margin-top: -2px;
+            font-size: 0.65rem; color: #aab0b8; letter-spacing: 2px;
+            text-transform: uppercase; display: block; font-weight: 400;
+            font-family: 'Inter', sans-serif; margin-top: -2px;
         }
 
-        .hamburger {
-            display: none;
-            font-size: 2rem;
-            cursor: pointer;
-            color: #D4AF37;
-            user-select: none;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 25px;
-            align-items: center;
-        }
-
-        .nav-links a {
-            color: #ffffff;
-            font-weight: 600;
-            font-size: 0.9rem;
-            transition: color 0.2s;
-        }
-
-        .nav-links a:hover {
-            color: #D4AF37;
-        }
-
-        .nav-links a.active {
-            color: #D4AF37;
-        }
-
+        .hamburger { display: none; font-size: 2rem; cursor: pointer; color: #D4AF37; user-select: none; }
+        .nav-links { display: flex; gap: 25px; align-items: center; }
+        .nav-links a { color: #ffffff; font-weight: 600; font-size: 0.9rem; transition: color 0.2s; }
+        .nav-links a:hover { color: #D4AF37; }
+        .nav-links a.active { color: #D4AF37; }
         .nav-cta {
-            background: #D4AF37;
-            color: #1A1A2E !important;
-            padding: 8px 20px;
-            border-radius: 40px;
-            font-weight: 700;
-            transition: 0.2s;
+            background: #D4AF37; color: #1A1A2E !important;
+            padding: 8px 20px; border-radius: 40px; font-weight: 700; transition: 0.2s;
         }
+        .nav-cta:hover { background: #e6c04c; transform: scale(1.05); }
 
-        .nav-cta:hover {
-            background: #e6c04c;
-            transform: scale(1.05);
-        }
-
-        @media (max-width: 768px) {
-            .hamburger {
-                display: block;
-            }
+        @media (max-width: 900px) {
+            .hamburger { display: block; }
             .nav-links {
-                display: none;
-                width: 100%;
-                flex-direction: column;
-                align-items: center;
-                gap: 15px;
-                padding: 20px 0;
-                background: #1A1A2E;
-                position: absolute;
-                top: 70px;
-                left: 0;
-                z-index: 999;
+                display: none; width: 100%; flex-direction: column; align-items: center;
+                gap: 15px; padding: 20px 0; background: #1A1A2E;
+                position: absolute; top: 70px; left: 0; z-index: 999;
                 border-bottom: 2px solid #D4AF37;
             }
-            .nav-links.active {
-                display: flex;
-            }
-            .nav-links a {
-                width: 100%;
-                text-align: center;
-                padding: 8px 0;
-            }
-            .nav-cta {
-                width: 80%;
-                text-align: center;
-            }
+            .nav-links.active { display: flex; }
+            .nav-links a { width: 100%; text-align: center; padding: 8px 0; }
+            .nav-cta { width: 80%; text-align: center; }
         }
 
         /* ============================================================
-           HERO HEADER
+           HERO
            ============================================================ */
         .page-header {
             background: linear-gradient(rgba(26, 26, 46, 0.88), rgba(26, 26, 46, 0.95)),
@@ -162,454 +75,215 @@
             padding: 100px 20px 60px;
             text-align: center;
         }
-
-        .page-header h1 {
-            font-size: 3rem;
-            font-weight: 700;
-            margin-bottom: 12px;
-        }
-
-        .page-header h1 span {
-            color: #D4AF37;
-        }
-
+        .page-header h1 { font-size: 3rem; font-weight: 700; margin-bottom: 12px; }
+        .page-header h1 span { color: #D4AF37; }
         .page-header .tagline {
-            font-size: 1.1rem;
-            max-width: 650px;
-            margin: 0 auto;
-            opacity: 0.9;
-            line-height: 1.7;
+            font-size: 1.1rem; max-width: 720px; margin: 0 auto;
+            opacity: 0.95; line-height: 1.7;
         }
-
-        .page-header .tagline strong {
-            color: #D4AF37;
-        }
+        .page-header .tagline strong { color: #D4AF37; }
 
         @media (max-width: 700px) {
-            .page-header h1 {
-                font-size: 2.2rem;
-            }
-            .page-header .tagline {
-                font-size: 1rem;
-            }
+            .page-header h1 { font-size: 2.2rem; }
+            .page-header .tagline { font-size: 1rem; }
         }
 
         /* ============================================================
            CONTAINER
            ============================================================ */
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 60px 20px;
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 2.4rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-            color: #1A1A2E;
-        }
-
-        .section-title span {
-            color: #D4AF37;
-        }
-
-        .section-subtitle {
-            text-align: center;
-            color: #7f8c8d;
-            margin-bottom: 40px;
-            font-size: 1.1rem;
-        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 60px 20px; }
+        .section-title { text-align: center; font-size: 2.4rem; font-weight: 700; margin-bottom: 8px; color: #1A1A2E; }
+        .section-title span { color: #D4AF37; }
+        .section-subtitle { text-align: center; color: #7f8c8d; margin-bottom: 40px; font-size: 1.1rem; }
 
         /* ============================================================
            CONTENT CARDS
            ============================================================ */
         .content-card {
-            background: #ffffff;
-            border-radius: 16px;
-            padding: 40px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-            margin-bottom: 30px;
+            background: #ffffff; border-radius: 16px; padding: 40px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); margin-bottom: 30px;
             border: 1px solid #eef2f7;
         }
-
-        .content-card h3 {
-            color: #1A1A2E;
-            font-size: 1.6rem;
-            margin-bottom: 16px;
-        }
-
-        .content-card h3 span {
-            color: #D4AF37;
-        }
-
-        .content-card p {
-            color: #2c3e50;
-            font-size: 1.05rem;
-            margin-bottom: 16px;
-            line-height: 1.8;
-        }
-
-        .content-card ul {
-            padding-left: 20px;
-            margin-top: 10px;
-            font-size: 1.05rem;
-            line-height: 2.2;
-            list-style: none;
-        }
-
-        .content-card ul li {
-            padding: 4px 0;
-        }
+        .content-card h3 { color: #1A1A2E; font-size: 1.6rem; margin-bottom: 16px; }
+        .content-card h3 span { color: #D4AF37; }
+        .content-card p { color: #2c3e50; font-size: 1.05rem; margin-bottom: 16px; line-height: 1.8; }
+        .content-card ul { padding-left: 0; margin-top: 10px; font-size: 1.05rem; line-height: 2.2; list-style: none; }
+        .content-card ul li { padding: 4px 0; }
 
         /* ============================================================
            SUBSIDIARY CARDS
            ============================================================ */
         .subsidiary-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 30px;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px;
         }
-
         .subsidiary-card {
-            background: #ffffff;
-            border-radius: 16px;
-            padding: 36px 28px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-            text-align: center;
-            border: 2px solid #eef2f7;
-            transition: 0.3s;
+            background: #ffffff; border-radius: 16px; padding: 32px 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); text-align: center;
+            border: 2px solid #eef2f7; transition: 0.3s;
         }
-
-        .subsidiary-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
-            border-color: #D4AF37;
-        }
-
-        .subsidiary-card .icon {
-            font-size: 3rem;
-            margin-bottom: 12px;
-            display: block;
-        }
-
-        .subsidiary-card h3 {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: #1A1A2E;
-            margin-bottom: 8px;
-        }
-
-        .subsidiary-card p {
-            color: #7f8c8d;
-            font-size: 0.95rem;
-            line-height: 1.7;
-            margin-bottom: 16px;
-        }
-
-        .subsidiary-card .btn-link {
-            color: #D4AF37;
-            font-weight: 700;
-            font-size: 0.95rem;
-            transition: 0.2s;
-            display: inline-block;
-        }
-
-        .subsidiary-card .btn-link:hover {
-            color: #b8942e;
-            transform: translateX(4px);
-        }
-
-        @media (max-width: 768px) {
-            .subsidiary-grid {
-                grid-template-columns: 1fr;
-            }
-        }
+        .subsidiary-card:hover { transform: translateY(-6px); box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1); border-color: #D4AF37; }
+        .subsidiary-card .icon { font-size: 3rem; margin-bottom: 12px; display: block; }
+        .subsidiary-card h3 { font-size: 1.4rem; font-weight: 700; color: #1A1A2E; margin-bottom: 8px; }
+        .subsidiary-card p { color: #7f8c8d; font-size: 0.95rem; line-height: 1.7; margin-bottom: 16px; }
+        .subsidiary-card .btn-link { color: #D4AF37; font-weight: 700; font-size: 0.95rem; transition: 0.2s; display: inline-block; }
+        .subsidiary-card .btn-link:hover { color: #b8942e; transform: translateX(4px); }
 
         /* ============================================================
-           GRID LAYOUT (Values)
+           VALUES GRID
            ============================================================ */
-        .grid-2 {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 30px;
-        }
-
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
         .value-card {
-            background: #f8f9fa;
-            border-radius: 16px;
-            padding: 30px 24px;
-            text-align: center;
-            border: 1px solid #eef2f7;
-            transition: 0.3s;
+            background: #f8f9fa; border-radius: 16px; padding: 30px 24px; text-align: center;
+            border: 1px solid #eef2f7; transition: 0.3s;
         }
-
-        .value-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
-            border-color: #D4AF37;
-        }
-
-        .value-card .card-icon {
-            font-size: 2.8rem;
-            margin-bottom: 16px;
-            display: block;
-        }
-
-        .value-card h3 {
-            margin-bottom: 8px;
-            font-size: 1.3rem;
-            color: #1A1A2E;
-            font-family: 'Inter', sans-serif;
-            font-weight: 700;
-        }
-
-        .value-card p {
-            color: #7f8c8d;
-            font-size: 0.95rem;
-            line-height: 1.7;
-        }
-
-        @media (max-width: 700px) {
-            .grid-2 {
-                grid-template-columns: 1fr;
-            }
-        }
+        .value-card:hover { transform: translateY(-6px); box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1); border-color: #D4AF37; }
+        .value-card .card-icon { font-size: 2.8rem; margin-bottom: 16px; display: block; }
+        .value-card h3 { margin-bottom: 8px; font-size: 1.3rem; color: #1A1A2E; font-family: 'Inter', sans-serif; font-weight: 700; }
+        .value-card p { color: #7f8c8d; font-size: 0.95rem; line-height: 1.7; }
+        @media (max-width: 700px) { .grid-2 { grid-template-columns: 1fr; } }
 
         /* ============================================================
            GOVERNMENT RECOGNITION
            ============================================================ */
         .gov-recognition {
-            background: #ffffff;
-            border-radius: 16px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-            padding: 40px;
-            margin: 40px 0;
-            text-align: center;
-            border: 2px solid #D4AF37;
+            background: #ffffff; border-radius: 16px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            padding: 40px; margin: 40px 0; text-align: center; border: 2px solid #D4AF37;
         }
-
-        .gov-recognition h3 {
-            color: #1A1A2E;
-            font-size: 1.8rem;
-            margin-bottom: 16px;
-        }
-
-        .gov-recognition h3 span {
-            color: #D4AF37;
-        }
-
+        .gov-recognition h3 { color: #1A1A2E; font-size: 1.8rem; margin-bottom: 16px; }
+        .gov-recognition h3 span { color: #D4AF37; }
         .gov-recognition img {
-            width: 100%;
-            max-width: 700px;
-            height: auto;
-            border-radius: 12px;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-            margin: 20px 0;
+            width: 100%; max-width: 700px; height: auto;
+            border-radius: 12px; box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); margin: 20px 0;
         }
-
-        .gov-recognition .caption {
-            color: #7f8c8d;
-            font-size: 0.95rem;
-            margin-top: 12px;
-            font-style: italic;
-        }
-
-        .gov-recognition .badge-container {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            flex-wrap: wrap;
-            margin-top: 20px;
-        }
-
-        .gov-recognition .trust-badge {
-            background: #f8f9fa;
-            padding: 10px 20px;
-            border-radius: 40px;
-            border: 1px solid #eef2f7;
-            font-weight: 600;
-            color: #1A1A2E;
-            font-size: 0.85rem;
+        .gov-recognition .caption { color: #7f8c8d; font-size: 0.95rem; margin-top: 12px; font-style: italic; line-height: 1.7; }
+        .badge-container { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 20px; }
+        .trust-badge {
+            background: #f8f9fa; padding: 10px 20px; border-radius: 40px;
+            border: 1px solid #eef2f7; font-weight: 600; color: #1A1A2E; font-size: 0.85rem;
         }
 
         /* ============================================================
            CONTACT
            ============================================================ */
         .contact-card {
-            background: #1A1A2E;
-            color: #ffffff;
-            border-radius: 16px;
-            padding: 40px;
-            text-align: center;
-            max-width: 500px;
-            margin: 0 auto;
+            background: #1A1A2E; color: #ffffff; border-radius: 16px; padding: 40px;
+            text-align: center; max-width: 500px; margin: 0 auto;
         }
-
-        .contact-card .phone {
-            font-size: 1.5rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-            color: #D4AF37;
-        }
-
-        .contact-card .email {
-            color: #cbd5e1;
-            margin-bottom: 20px;
-        }
-
+        .contact-card .phone { font-size: 1.5rem; font-weight: 700; margin-bottom: 8px; color: #D4AF37; }
+        .contact-card .email { color: #cbd5e1; margin-bottom: 20px; word-break: break-all; }
         .contact-card .btn-primary {
-            display: inline-block;
-            background: #D4AF37;
-            color: #1A1A2E;
-            padding: 14px 36px;
-            border-radius: 50px;
-            font-weight: 700;
-            transition: 0.2s;
+            display: inline-block; background: #D4AF37; color: #1A1A2E;
+            padding: 14px 36px; border-radius: 50px; font-weight: 700; transition: 0.2s;
         }
-
-        .contact-card .btn-primary:hover {
-            background: #e6c04c;
-            transform: scale(1.05);
-        }
+        .contact-card .btn-primary:hover { background: #e6c04c; transform: scale(1.05); }
 
         /* ============================================================
-           WHATSAPP FLOATING BUTTON
+           WHATSAPP FLOAT
            ============================================================ */
         .wa-float {
-            position: fixed;
-            bottom: 24px;
-            right: 24px;
-            background: #25D366;
-            color: white;
-            padding: 14px 20px;
-            border-radius: 50px;
-            font-weight: 700;
-            text-decoration: none;
-            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            z-index: 999;
-            font-size: 0.95rem;
+            position: fixed; bottom: 24px; right: 24px; background: #25D366; color: white;
+            padding: 14px 20px; border-radius: 50px; font-weight: 700; text-decoration: none;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); display: flex; align-items: center;
+            gap: 8px; z-index: 999; font-size: 0.95rem;
         }
-
-        .wa-float:hover {
-            transform: scale(1.05);
-        }
+        .wa-float:hover { transform: scale(1.05); }
 
         /* ============================================================
-           RESPONSIVE
+           FOOTER
            ============================================================ */
+        footer {
+            background: #071426; color: #dbe4f0; text-align: center;
+            padding: 30px 20px; line-height: 1.9; font-size: 0.9rem;
+        }
+        footer a { color: #D4AF37; }
+
         @media (max-width: 700px) {
-            .section-title {
-                font-size: 1.8rem;
-            }
-            .content-card {
-                padding: 24px 18px;
-            }
-            .content-card h3 {
-                font-size: 1.3rem;
-            }
-            .content-card ul {
-                font-size: 0.95rem;
-            }
-            .gov-recognition {
-                padding: 24px 16px;
-            }
-            .gov-recognition h3 {
-                font-size: 1.3rem;
-            }
-            .wa-float {
-                padding: 12px 16px;
-                font-size: 0.85rem;
-            }
+            .section-title { font-size: 1.8rem; }
+            .content-card { padding: 24px 18px; }
+            .content-card h3 { font-size: 1.3rem; }
+            .content-card ul { font-size: 0.95rem; }
+            .gov-recognition { padding: 24px 16px; }
+            .gov-recognition h3 { font-size: 1.3rem; }
+            .wa-float { padding: 12px 16px; font-size: 0.85rem; }
         }
     </style>
 </head>
 <body>
 
     <!-- ===== NAVIGATION ===== -->
-   <nav>
+    <nav>
         <div class="logo">
-            <a href="index.html" class="logo-link">
-                <!-- LOGO IMAGE -->
-                <img src="image/drecot-logo.png" alt="Drecot Consults Logo" class="logo-img">
-                
-                <!-- TEXT BESIDE IT -->
-                <!-- <div class="logo-text">
-                    <span class="brand-name">Drecot <span class="gold">Consults</span></span>
-                    <span class="logo-sub">Parent Company</span>
-                </div> -->
+            <a href="index.html" class="logo-link" aria-label="Drecot Consults Home">
+                <img src="drecot-logo-dark-header.png" alt="Drecot Consults Logo" class="logo-img">
             </a>
         </div>
-        <div class="hamburger" onclick="toggleMenu()">☰</div>
+        <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">☰</div>
         <div class="nav-links" id="navLinks">
-            <a href="index.html" class="active">Home</a>
-            <a href="about.html">About</a>
-            <a href="services.html">Services</a>
-            <a href="contac.html" class="nav-cta">Contact Us</a>
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="brand.html">Our Brands</a>
+            <a href="our-story.html">Our Story</a>
+            <a href="golden-hand-challenge.html">Challenge</a>
+            <a href="golden-hand.html">Award</a>
+            <a href="#contact" class="nav-cta">Contact Us</a>
         </div>
     </nav>
 
-    <!-- ===== HERO HEADER ===== -->
+    <!-- ===== HERO ===== -->
     <header class="page-header">
         <h1>About <span>Drecot Consults</span></h1>
         <p class="tagline">
-            The parent company of <strong>Kwashate</strong> and <strong>HospitalityRecruit</strong> –
-            building excellence in events, hospitality, and recruitment across Africa.
+            The parent company behind <strong>Kwashate</strong>, <strong>HospitalityRecruit</strong>,
+            <strong>Dahiru Obori Media</strong>, <strong>One Stack Agency</strong> and <strong>HTEA</strong> —
+            building excellence in media, recruitment, technology, and hospitality awards across Nigeria.
         </p>
     </header>
 
     <!-- ===== MAIN CONTENT ===== -->
     <section class="container">
 
-        <!-- ===== WHO WE ARE ===== -->
+        <!-- WHO WE ARE -->
         <div class="content-card">
             <h3>🏛️ <span>Who We Are</span></h3>
             <p>
-                Drecot Consults is a visionary parent company that provides strategic direction,
-                operational support, and brand development to its subsidiaries. We are committed
-                to building businesses that create lasting impact and drive positive change
-                across the African continent.
+                Drecot Consults is a Nigerian hospitality consulting company that provides strategic direction,
+                operational support, and brand development to its subsidiaries. We are committed to building
+                businesses that create lasting impact and raise the standard of hospitality across Africa.
             </p>
             <p>
-                Through <strong>Kwashate</strong>, we celebrate and honour excellence in the
-                hospitality and tourism industry. Through <strong>HospitalityRecruit</strong>,
-                we connect top talent with leading hospitality organizations.
-            </p>
-            <p>
-                Our goal is to raise the standard of service across Nigeria by providing training,
-                staffing, and recognition where it is needed most.
+                Through <strong>Dahiru Obori Media</strong>, we teach hotels how to stop losing guests.
+                Through <strong>HospitalityRecruit</strong>, we connect trained staff with leading hotels and restaurants.
+                Through <strong>One Stack Agency</strong>, we build websites, online booking and WhatsApp booking systems.
+                Through <strong>HTEA (Hospitality and Tourism Expo Awards)</strong> and <strong>Kwashate</strong>,
+                we honour and reward excellence across the industry.
             </p>
         </div>
 
-        <!-- ===== OUR MISSION ===== -->
+        <!-- MISSION -->
         <div class="content-card">
             <h3>🎯 <span>Our Mission</span></h3>
             <p>
-                To increase the level of comfort and loyalty of guests, to raise demand for
-                hospitality industry services and related spheres, and to contribute to the
-                economic growth of the nation.
+                To raise the standard of hospitality in Nigeria — so that hotels and restaurants attract
+                more guests, train reliable staff, build modern systems, and earn the recognition they deserve.
             </p>
             <p>We achieve this by:</p>
             <ul>
-                <li>🏆 <strong>Recognizing excellence</strong> through prestigious awards like Kwashate.</li>
-                <li>🤝 <strong>Providing trained professionals</strong> to hotels and event centers.</li>
-                <li>📈 <strong>Consulting</strong> with businesses and governments to develop tourism strategies.</li>
-                <li>🎓 <strong>Offering certification programs</strong> to upskill the next generation of hospitality leaders.</li>
+                <li>🏆 <strong>Recognising excellence</strong> through HTEA and Kwashate (Kwara State Hospitality and Tourism Expo).</li>
+                <li>🤝 <strong>Providing trained professionals</strong> through HospitalityRecruit.</li>
+                <li>💻 <strong>Building digital systems</strong> through One Stack Agency.</li>
+                <li>📣 <strong>Teaching daily lessons</strong> through Dahiru Obori Media.</li>
+                <li>🎓 <strong>Offering training and certification</strong> to upskill hospitality staff.</li>
             </ul>
         </div>
 
-        <!-- ===== OUR CORE VALUES ===== -->
+        <!-- CORE VALUES -->
         <div class="content-card">
             <h3>💎 <span>Our Core Values</span></h3>
             <div class="grid-2">
                 <div class="value-card">
                     <span class="card-icon">🤝</span>
                     <h3>Integrity</h3>
-                    <p>We operate with complete transparency. We rely on private sector collaboration and trust, not government funding.</p>
+                    <p>We operate with complete transparency and trust in every partnership we build.</p>
                 </div>
                 <div class="value-card">
                     <span class="card-icon">🌟</span>
@@ -619,59 +293,60 @@
                 <div class="value-card">
                     <span class="card-icon">🌍</span>
                     <h3>Community</h3>
-                    <p>We are deeply rooted in the communities we serve. We prioritize local talent, local partnerships, and local growth.</p>
+                    <p>We are deeply rooted in the communities we serve — prioritising local talent, local partnerships and local growth.</p>
                 </div>
                 <div class="value-card">
                     <span class="card-icon">🚀</span>
                     <h3>Innovation</h3>
-                    <p>We embrace modern technology and forward-thinking strategies to ensure our clients stay ahead of the competition.</p>
+                    <p>We embrace modern technology and forward-thinking strategies to keep our clients ahead of the competition.</p>
                 </div>
             </div>
         </div>
 
-        <!-- ===== OUR SUBSIDIARIES ===== -->
+        <!-- SUBSIDIARIES / BRANDS -->
         <div class="content-card">
-            <h3>🏢 <span>Our Subsidiaries</span></h3>
-            <p>Drecot Consults operates through two specialized divisions designed to serve the hospitality industry at every level.</p>
+            <h3>🏢 <span>Our Brands &amp; Subsidiaries</span></h3>
+            <p>Drecot Consults operates through specialist divisions serving the hospitality industry at every level.</p>
 
             <div class="subsidiary-grid">
                 <div class="subsidiary-card">
-                    <span class="icon">🏆</span>
-                    <h3>Kwashate</h3>
-                    <p>
-                        The Kwara State Hospitality and Tourism Expo is the premier awards ceremony
-                        recognizing excellence in hotels, restaurants, transport, and tourism services
-                        across Nigeria.
-                    </p>
-                    <a href="https://kwashate.netlify.app" class="btn-link">Visit Kwashate →</a>
+                    <span class="icon">📣</span>
+                    <h3>Dahiru Obori Media</h3>
+                    <p>Daily lessons helping Nigerian hotels stop losing guests, through <em>Hotel Business Uncovered</em>.</p>
+                    <a href="brand.html" class="btn-link">Learn More →</a>
                 </div>
                 <div class="subsidiary-card">
                     <span class="icon">🏨</span>
                     <h3>HospitalityRecruit</h3>
-                    <p>
-                        Our dedicated recruitment division providing highly trained professional
-                        staff for hotels, restaurants, and event centers across Nigeria and beyond.
-                    </p>
-                    <a href="https://hospitalityrecruit.netlify.app" class="btn-link">Visit HospitalityRecruit →</a>
+                    <p>Recruiting and training receptionists, housekeepers, chefs, waiters and other hospitality staff.</p>
+                    <a href="https://hospitalityrecruit.netlify.app" target="_blank" rel="noopener" class="btn-link">Visit HospitalityRecruit →</a>
+                </div>
+                <div class="subsidiary-card">
+                    <span class="icon">💻</span>
+                    <h3>One Stack Agency</h3>
+                    <p>Websites, online booking, WhatsApp booking and digital systems for hotels and restaurants.</p>
+                    <a href="brand.html" class="btn-link">Learn More →</a>
+                </div>
+                <div class="subsidiary-card">
+                    <span class="icon">🏆</span>
+                    <h3>HTEA &amp; Kwashate</h3>
+                    <p>Hospitality and Tourism Expo Awards — plus Kwashate, the Kwara State Hospitality and Tourism Expo.</p>
+                    <a href="https://kwashate.netlify.app" target="_blank" rel="noopener" class="btn-link">Visit Kwashate →</a>
                 </div>
             </div>
         </div>
 
-        <!-- ===== GOVERNMENT RECOGNITION ===== -->
+        <!-- GOVERNMENT RECOGNITION -->
         <div class="gov-recognition">
-            <h3>🏛️ <span>Government Recognized Excellence</span></h3>
-
+            <h3>🏛️ <span>Government Recognised Excellence</span></h3>
             <img
                 src="https://static.wixstatic.com/media/4fdb46_6190714e4211431e86f96e7a7e6b8a4d~mv2.jpeg/v1/fill/w_988,h_724,al_c,q_85,usm_4.00_1.00_0.00,enc_avif,quality_auto/4fdb46_6190714e4211431e86f96e7a7e6b8a4d~mv2.jpeg"
-                alt="Drecot Consults with the Deputy Governor of Kwara State"
-            >
-
+                alt="Drecot Consults delegation with the Deputy Governor of Kwara State">
             <p class="caption">
                 Drecot Consults has operated at the highest levels of government. This photo captures
                 our delegation alongside the Deputy Governor of Kwara State and the National Orientation
                 Agency (NOA) during the approval of the Kwashate project.
             </p>
-
             <div class="badge-container">
                 <span class="trust-badge">✅ Endorsed by the Director of Hotels, Kwara State</span>
                 <span class="trust-badge">🏛️ Approved by the National Orientation Agency (NOA)</span>
@@ -679,36 +354,44 @@
             </div>
         </div>
 
-        <!-- ===== WHY CHOOSE US ===== -->
+        <!-- WHY CHOOSE US -->
         <div class="content-card">
             <h3>✅ <span>Why Choose Drecot Consults?</span></h3>
             <ul>
-                <li>🏆 <strong>Government-Approved:</strong> We have worked directly with the Deputy Governor of Kwara State and the National Orientation Agency.</li>
-                <li>🤝 <strong>Industry Partnerships:</strong> We partner with hotels, airlines, and tourism boards across Nigeria.</li>
-                <li>🎓 <strong>Certified Training:</strong> We offer certified training programs to upskill hospitality staff.</li>
-                <li>📈 <strong>Proven Results:</strong> We have successfully organized state-level expos and placed hundreds of staff in leading hotels.</li>
-                <li>🏢 <strong>Two Dynamic Brands:</strong> As the parent company of Kwashate and HospitalityRecruit, we offer comprehensive hospitality solutions.</li>
+                <li>🏆 <strong>Government-Approved:</strong> Worked directly with the Deputy Governor of Kwara State and the National Orientation Agency.</li>
+                <li>🤝 <strong>Industry Partnerships:</strong> Partnered with hotels, airlines and tourism boards across Nigeria.</li>
+                <li>🎓 <strong>Certified Training:</strong> Certified training programmes for hospitality staff.</li>
+                <li>📈 <strong>Proven Results:</strong> Organised state-level expos and placed hospitality staff in leading hotels.</li>
+                <li>🏢 <strong>Multiple Specialist Brands:</strong> Media, recruitment, technology and awards under one company.</li>
             </ul>
         </div>
     </section>
 
-    <!-- ===== CONTACT SECTION ===== -->
+    <!-- ===== CONTACT ===== -->
     <section id="contact" class="container" style="padding-top:0;">
         <h2 class="section-title">Get In <span>Touch</span></h2>
         <p class="section-subtitle">Have a project in mind? Let's discuss how Drecot Consults can help.</p>
         <div class="contact-card">
             <div class="phone">📞 08039661354</div>
             <div class="email">oborimusa@gmail.com</div>
-            <a href="https://wa.me/2348039661354?text=Hello%20Drecot%20Consults!%20I%20need%20more%20information." class="btn-primary">📱 Chat on WhatsApp</a>
+            <a href="https://wa.me/2348039661354?text=Hello%20Drecot%20Consults!%20I%20need%20more%20information." target="_blank" rel="noopener" class="btn-primary">📱 Chat on WhatsApp</a>
         </div>
     </section>
 
-    <!-- ===== WHATSAPP FLOATING BUTTON ===== -->
-    <a href="https://wa.me/2348039661354?text=Hello%20Drecot%20Consults!%20I%20need%20more%20information." class="wa-float">
+    <!-- ===== WHATSAPP FLOAT ===== -->
+    <a href="https://wa.me/2348039661354?text=Hello%20Drecot%20Consults!%20I%20need%20more%20information." target="_blank" rel="noopener" class="wa-float" aria-label="Chat with Drecot Consults on WhatsApp">
         💬 Chat with us
     </a>
 
-    <!-- ===== JAVASCRIPT ===== -->
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p><b>Drecot Consults</b> — Training • Recruitment • Digital Systems • Awards</p>
+        <p>Excellent hospitality is everybody's business.</p>
+        <p>© 2026 Drecot Consults. All rights reserved.</p>
+        <p><a href="golden-hand-challenge.html">Golden Hand Challenge</a> • <a href="golden-hand.html">Golden Hand Award</a></p>
+    </footer>
+
+    <!-- ===== JS ===== -->
     <script>
         function toggleMenu() {
             var menu = document.getElementById("navLinks");
