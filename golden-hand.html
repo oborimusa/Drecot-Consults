@@ -30,8 +30,13 @@
             z-index: 1000;
             border-bottom: 1px solid rgba(212, 175, 55, 0.25);
         }
-        .logo-img { width: 150px; height: auto; object-fit: contain; border-radius: 8px; display: block; }
-
+        .logo-img {
+            width: 150px;
+            height: auto;
+            object-fit: contain;
+            border-radius: 8px;
+            display: block;
+        }
         .hamburger { display: none; font-size: 2rem; cursor: pointer; color: #D4AF37; user-select: none; }
         .nav-links { display: flex; gap: 25px; align-items: center; }
         .nav-links a { color: #ffffff; font-weight: 600; font-size: 0.9rem; transition: color 0.2s; }
@@ -54,6 +59,7 @@
             .nav-links.active { display: flex; }
             .nav-links a { width: 100%; text-align: center; padding: 8px 0; }
             .nav-cta { width: 80%; text-align: center; }
+            .logo-img { width: 120px; }
         }
 
         /* ============================================================
@@ -114,7 +120,7 @@
         }
 
         /* ============================================================
-           HOW IT FITS TOGETHER
+           EXPLAIN CARDS
            ============================================================ */
         .explain-grid {
             display: grid;
@@ -206,7 +212,7 @@
         .step p { color: #c7d3e3; line-height: 1.65; }
 
         /* ============================================================
-           AWARD CATEGORIES / INFO CARDS
+           AWARD INFO CARDS
            ============================================================ */
         .info-grid {
             display: grid;
@@ -262,6 +268,8 @@
             .apply h2 { font-size: 1.6rem; }
             .btn.outline { margin: 12px 0 0; }
             .step { flex-direction: column; gap: 10px; }
+            .container { padding: 50px 18px; }
+            .apply { padding-bottom: 90px; }
         }
 
         /* ============================================================
@@ -306,7 +314,7 @@
     <nav>
         <div class="logo">
             <a href="index.html" aria-label="Drecot Consults Home">
-                <img src="image/drecot-logo-dark-header.png" alt="Drecot Consults">
+                <img src="image/drecot-logo-dark-header.png" alt="Drecot Consults" class="logo-img">
             </a>
         </div>
         <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">☰</div>
@@ -327,7 +335,7 @@
         <p>Contestants compete live in their specialized department, then face a cross-department crisis scenario. Winners are crowned with the Golden Hand Award — an HTEA honour for excellence in Nigerian hospitality.</p>
     </header>
 
-    <!-- ===== HOW IT FITS TOGETHER ===== -->
+    <!-- ===== CHALLENGE vs AWARD ===== -->
     <section class="container">
         <h2 class="section-title">Challenge &amp; Award — One Initiative</h2>
         <p class="section-subtitle">The Golden Hand is both a live competition and a mark of honour. Here is how the two connect.</p>
@@ -361,18 +369,6 @@
                 <p>Speed, neatness &amp; 5-star standard. Timed live on stage with judges inspecting every fold.</p>
                 <div class="winner"><strong>Winner:</strong> Master of Housekeeping</div>
             </div>
-
-            <div class="dept-card">
-                <h3>🍽️ Table Setting &amp; Service</h3>
-                <p>Precision, etiquette, and guest interaction. The hand that serves with grace under pressure.</p>
-                <div class="winner"><strong>Winner:</strong> Master of Service</div>
-            </div>
-
-            <div class="dept-card">
-                <h3>🛎️ Front Desk &amp; Reception</h3>
-                <p>Warmth, speed and problem-solving. Handling check-ins, complaints and first impressions live.</p>
-                <div class="winner"><strong>Winner:</strong> Master Receptionist</div>
-            </div>
         </div>
 
         <div class="crisis">
@@ -384,7 +380,7 @@
     <!-- ===== HOW IT WORKS ===== -->
     <section class="container" style="padding-top:0;">
         <h2 class="section-title">How It Works</h2>
-        <p class="section-subtitle">Four rounds. Real skills. Real pressure.</p>
+        <p class="section-subtitle">Real skills. Real pressure. Real recognition.</p>
 
         <div class="steps">
             <div class="step">
@@ -397,8 +393,8 @@
             <div class="step">
                 <div class="num">2</div>
                 <div>
-                    <h3>Department Round</h3>
-                    <p>Each contestant competes in their specialized department — cooking, housekeeping, service, or reception — judged live by industry professionals.</p>
+                    <h3>Competition Round</h3>
+                    <p>Each contestant competes in their specialized department — such as Live Cooking or Bed Making — judged live by industry professionals.</p>
                 </div>
             </div>
             <div class="step">
@@ -461,7 +457,6 @@
     <!-- ===== FOOTER ===== -->
     <footer>
         <p><b>The Golden Hand</b> — A Challenge &amp; Award Initiative by HTEA / Drecot Consults</p>
-        <p>Not a beauty pageant. A skills battle.</p>
         <p>© 2026 Drecot Consults. All rights reserved.</p>
         <p><a href="index.html">Home</a> • <a href="about.html">About</a> • <a href="brand.html">Our Brands</a></p>
     </footer>
